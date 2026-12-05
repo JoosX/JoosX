@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="mailto:daniel19092005ortecho@gmail.com">Contacto</a> ·
-  <a href="https://www.linkedin.com/in/jorge-daniel-ortecho-serrano-909962354/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/jorge-daniel-ortecho-serrano-909962354/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="18" height="18" align="absmiddle" /></a> ·
   <a href="#tecnologías">Tecnologías</a> ·
   <a href="#proyectos">Proyectos</a>
 </p>
