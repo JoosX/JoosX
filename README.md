@@ -28,7 +28,7 @@
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,vue" alt="HTML, CSS y Vue" />
+<img src="https://skillicons.dev/icons?i=html,css,vue,react,nextjs,tailwind" alt="HTML, CSS, Vue, React, Next.js y Tailwind CSS" />
 
 **Backend**
 
@@ -37,6 +37,12 @@
 **Bases de datos y ORM**
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,prisma" alt="MySQL, PostgreSQL y Prisma" />
+
+**Desarrollo de escritorio**
+
+<img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" />
+
+.NET y WPF
 
 **Herramientas y desarrollo de videojuegos**
 
