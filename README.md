@@ -11,8 +11,11 @@
 </p>
 
 <p align="center">
-  <a href="mailto:daniel19092005ortecho@gmail.com">Contacto</a> ·
-  <a href="https://www.linkedin.com/in/jorge-daniel-ortecho-serrano-909962354/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="18" height="18" align="absmiddle" /></a> ·
+  <a href="https://www.linkedin.com/in/jorge-daniel-ortecho-serrano-909962354/"><img src="https://img.shields.io/badge/LINKEDIN-0077A8?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:daniel19092005ortecho@gmail.com"><img src="https://img.shields.io/badge/CORREO-C43C2B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Correo" /></a>
+</p>
+
+<p align="center">
   <a href="#tecnologías">Tecnologías</a> ·
   <a href="#proyectos">Proyectos</a>
 </p>
